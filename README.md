@@ -16,7 +16,9 @@
 
 ---
 
-## 🌐 Live Demo
+## 🌐 Hackathon submission and Live Demo
+
+**[https://lablab.ai/ai-hackathons/complete-ai-agent-hackathon/jobonauts/careerink-ai-powered-it-career-transition-platform/](https://lablab.ai/ai-hackathons/complete-ai-agent-hackathon/jobonauts/careerink-ai-powered-it-career-transition-platform/)**
 
 **[https://07sh1vso.run.complete.dev/](https://07sh1vso.run.complete.dev/)**
 
