@@ -2,6 +2,7 @@
 const BACKEND_URL = process.env.BACKEND_INTERNAL_URL || 'http://localhost:3007';
 
 const nextConfig = {
+  output: 'export',  // Enable static export
   async rewrites() {
     return [
       {
